@@ -1,0 +1,217 @@
+#EXTM3U
+#EXTINF:-1 group-title="Anime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Max_Anime_Logo.png",Max anime
+https:\\cdnlive.klicgo.net\maxanime\live\playlist.m3u8
+#EXTINF:-1 group-title="Anime" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2J66KgmFlYUX0jzB57YGnvuQbUhHFB14SxBM2wC3DQwDdHZtLrVDSBjHElpGIxkEOmXCRQaa6D_5oiXMBYNH4OkbnDteITS-3ZtzUO3zma21TIKDFvMToEHGFeJQq8nrAVJ7gd6yS7vSOyFZNyLpCQJOaYSOg9hV-3hQwHKeqLZkR_KTO2xMnLUAVgTF/w557-h466/2296_sin_titulo_20261018190700.png",TL+
+https:\\cdn.40mediagroup.com\live\c7eds\TLMasSV\SA_LIVE_hls_enc\master.m3u8
+#EXTINF:-1 tvg-logo="https://es.wikipedia.org/wiki/Archivo:Pluto_TV_logo_2024.svg",Pluto TV Anime Latam
+https:\\jmp2.uk\plu-5dcde17bf6591d0009839e02.m3u8
+#EXTINF:-1,Naruto en Español
+https:\\jmp2.uk\plu-5ee92e72fb286e0007285fec.m3u8
+#EXTINF:-1 group-title="Anime",Naruto Shipudden
+https:\\jmp2.uk\plu-64c92f965580090008084968.m3u8
+#EXTINF:-1 group-title="Anime",One Piece ES
+https:\\jmp2.uk\plu-680ba8992472a7200a183eb5.m3u8
+#EXTINF:-1 group-title="Peliculas",AMC en español
+https:\\amc-amcespanol-1-us.vizio.wurl.tv\playlist.m3u8
+#EXTINF:-1 group-title="Deportes",beIN Sports Xtra Espanol
+https:\\dc1644a9jazgj.cloudfront.net\beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 group-title="Series",CBS Espanol
+https:\\jmp2.uk\plu-668c5cb4f01dbe0008dd4082.m3u8
+#EXTINF:-1 group-title="Peliculas",Cine en Español
+https:\\jmp2.uk\plu-5cf96b1c4f1ca3f0629f4bf0.m3u8
+#EXTINF:-1 group-title="Noticias",CNN español
+https:\\amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv\playlist.m3u8
+#EXTINF:-1 group-title="Series",Comedy Central Latam
+https:\\jmp2.uk\plu-5cf96dad1652631e36d43320.m3u8
+#EXTINF:-1,CSI Español
+https:\\jmp2.uk\plu-604928d54a4f730007ff76bc.m3u8
+#EXTINF:-1 group-title="Series",CSI Miami
+https:\\jmp2.uk\plu-632b5950b515b000079e6b81.m3u8
+#EXTINF:-1 group-title="Series",CSI NY
+https:\\jmp2.uk\plu-632b606e12a67b0007c9e371.m3u8
+#EXTINF:-1 group-title="Cultura",Love Nature en Español
+https:\\bantel-cdn1.iptvperu.tv:1936\ZyphraCast\love-nature\chunks.m3u8
+#EXTINF:-1 group-title="Series",MTV en Español
+https:\\jmp2.uk\plu-5cf96d351652631e36d4331f.m3u8
+#EXTINF:-1 group-title="Caricaturas",Nikelodeon en Español
+https:\\jmp2.uk\plu-5d8d08395f39465da6fb3ec4.m3u8
+#EXTINF:-1,RAV español
+https:\\stream.weathernationtv.com\RAVESPFreeCast_kejgeuue3876UZE\RAVESPFreeCast.m3u8
+#EXTINF:-1 group-title="Peliculas",Rutine español
+https:\\run-rt-uh-roku.otteravision.com\run\rt_uh\rt_uh.m3u8
+#EXTINF:-1 group-title="Series",The Walking Dead en español
+https:\\jmp2.uk\plu-5e82bb378601b80007b4bd78.m3u8
+#EXTINF:-1 group-title="Animes",YU-GI-OH en español
+https:\\amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv\playlist\amg01796-fastmediafast-yugiohees-rakutenes\playlist.m3u8
+#EXTINF:-1 group-title="Series",TL Santana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8?fbclid=IwdGRjcAUdaR5jbGNrBR1pG3Bkb2YBZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEedEq7Nbdaw1sN4TEuIjO7VYJmYs2l20PpWkJisxiYWsanAu0Sx-iDsC9cWMQ_aem_cs_PqWMUCv4Qlf2K0Zlvbw
+#EXTINF:-1 group-title="Peliculas",Star Channel Latam
+https://cdnbarinas.tvzamora.com/starchannel/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Peliculas",Sony Movies Latam
+https:\\cdnbarinas.tvzamora.com\sonymovies\index.m3u8
+#EXTINF:-1 group-title="Peliculas",Pluto TV Sci-fy
+https:\\jmp2.uk\plu-5f2817d3d7573a00080f9175.m3u8
+#EXTINF:-1 group-title="Peliculas",Pluto TV Romance
+https:\\jmp2.uk\plu-5dd7ea2aeab5230009986735.m3u8
+#EXTINF:-1 group-title="Peliculas",Pluto TV cine Familiar latam
+https:\\jmp2.uk\plu-5dd6ddb30a1d8a000908ed4c.m3u8
+#EXTINF:-1 group-title="Peliculas",Pluto TV Cine Drama Latam
+https:\\jmp2.uk\plu-5dcddfcb229eff00091b6bdf.m3u8
+#EXTINF:-1 group-title="Peliculas",Pluto TV Comedia Latam
+https:\\jmp2.uk\plu-5dcdde78f080d900098550e4.m3u8
+#EXTINF:-1 group-title="Peliculas",HBO Extreme Latam
+https:\\cdnbarinas.tvzamora.com\hboxtreme\index.m3u8
+#EXTINF:-1 group-title="Peliculas",HBO Signature
+https:\\cdnbarinas.tvzamora.com\hbosignature\index.m3u8
+#EXTINF:-1 group-title="Peliculas",HBO HD
+https:\\streaming.onnethn.com\HBO\playlist.m3u8
+#EXTINF:-1 group-title="Peliculas",HBO
+https:\\cdnbarinas.tvzamora.com\hbohd\index.m3u8
+#EXTINF:-1 group-title="Peliculas",HBO2 Latam
+http:\\45.171.64.30:6060\play\a00i\index.m3u8
+#EXTINF:-1 group-title="Peliculas",De Pelicula
+https://cdnbarinas.tvzamora.com/depelicula/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Peliculas",Cinemax
+https:\\cdnbarinas.tvzamora.com\cinemax\index.m3u8
+#EXTINF:-1 group-title="Peliculas",CineLatino
+http:\\168.196.127.137:6001\play\a08o\index.m3u8
+#EXTINF:-1 group-title="Peliculas",Cine Terror Latam
+https:\\jmp2.uk\plu-5dcddf1ed95e740009fef7ab.m3u8
+#EXTINF:-1 group-title="Series",AXN Latam
+http:\\45.184.109.10\live\69393EAE6ADBC65A68F942022362A202\10.m3u8
+#EXTINF:-1 group-title="Series",AXN Andes
+http:\\181.78.8.199:8000\play\a0cu\index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 2
+http:\\186.33.57.100:8000\play\a1xe\index.m3u8
+#EXTINF:-1 group-title="Peliculas",Canal 3 El impresionante
+https:\\cloud2.streaminglivehd.com:2020\hls\8036\8036.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 6
+http:\\186.33.57.100:8000\play\a1x9\index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 10
+http:\\186.33.57.100:8000\play\a1xa\index.m3u8
+#EXTINF:-1 group-title="Series",Canal 11 TuTV
+https:\\stream.giostreaming.app\canal11\canal11.m3u8
+#EXTINF:-1 group-title="Series",Quamtum
+https:\\cdn.kift.live\live\quantumtvla\index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 2 Latam
+http:\\38.211.118.56:50002\play\a0fa\index.m3u8
+#EXTINF:-1 group-title="Deportes",beIn Sports Extra ñ
+https:\\dc1644a9jazgj.cloudfront.net\beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 group-title="Deportes",Real Madrid TV
+http:\\90.163.85.113:8093\stream\26\index.m3u8
+#EXTINF:-1 group-title="Deportes",Real Madrid TV English
+https:\\rmtv.akamaized.net\hls\live\2043154\rmtv-en-web\master.m3u8
+#EXTINF:-1 group-title="Deportes",Fox Central [El salvador]
+http:\\186.33.57.100:8000\play\a2po\index.m3u8
+#EXTINF:-1 group-title="Caricaturas",Discovery Kids Latam
+http:\\38.224.231.176:8000\play\a01j\index.m3u8
+#EXTINF:-1 group-title="Caricaturas",Disney Channel Latam
+https://cdnbarinas.tvzamora.com/disneychannel/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Caricaturas",Disney Jr. Latam
+http:\\190.14.10.19:16000\play\a02d\index.m3u8
+#EXTINF:-1 group-title="Caricaturas",Nick Jr
+https:\\jmp2.uk\plu-5ddd7cb2cbb9010009b4fe32.m3u8
+#EXTINF:-1 group-title="Caricaturas",Nick Jr. HD
+https:\\streaming.onnethn.com\NICK_JR\playlist.m3u8
+#EXTINF:-1 group-title="Caricaturas",Nickelodeon Latam
+http:\\181.78.79.131:8000\play\a0qm
+#EXTINF:-1 group-title="Series",Nickelodeon Teen
+https:\\jmp2.uk\plu-5fab09a8749b1a00077d35d2.m3u8
+#EXTINF:-1 group-title="Caricaturas",Nickelodeon Toons
+https:\\jmp2.uk\plu-645952687cb4b100084ed52e.m3u8
+#EXTINF:-1 group-title="Caricaturas",Pluto TV Kids Latam
+https:\\jmp2.uk\plu-5dd6dae8ce788b0009eaf77b.m3u8
+#EXTINF:-1 group-title="Caricaturas",Pluto TV. Jr. Latam
+https:\\jmp2.uk\plu-5dcde2ac4bc6c500094ab45b.m3u8
+#EXTINF:-1 group-title="Caricaturas",Bob Esponja Pantalones Cuadrados
+https:\\jmp2.uk\plu-6254598f5083f800076d8563.m3u8
+#EXTINF:-1 group-title="Caricaturas",Nickelodeon en Español
+https:\\jmp2.uk\plu-5d8d08395f39465da6fb3ec4.m3u8
+#EXTINF:-1 group-title="Caricaturas",Cartoon Network Latam
+https:\\cdnbarinas.tvzamora.com\cartoon_network\index.m3u8
+#EXTINF:-1 group-title="Caricaturas",MR Bean Animado ES
+https:\\amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv\playlist\amg00627-banijayfast-mrbeanescc-rakutenes\playlist.m3u8
+#EXTINF:-1 group-title="Cultura",Cosmos TV
+https:\\video.hostingcaaguazu.com:19360\cosmostv\cosmostv.m3u8
+#EXTINF:-1 group-title="Cultura",Discovery Science Latam
+https:\\cdnbarinas.tvzamora.com\dscience\index.m3u8
+#EXTINF:-1 group-title="Cultura",Animal Planet Latam
+https:\\cdnbarinas.tvzamora.com\animal_planet\index.m3u8
+#EXTINF:-1 group-title="Cultura",H2 Latam
+http:\\138.121.15.230:9002\HISTORY-2\index.m3u8
+#EXTINF:-1 group-title="Cultura",History Channel Latam
+http:\\15.204.246.24:8080\HistoryHD\index.m3u8
+#EXTINF:-1 group-title="Cultura",History Soth America
+http:\\45.184.109.10\live\69393EAE6ADBC65A68F942022362A202\37.m3u8
+#EXTINF:-1 group-title="Cultura",Investigation Discovery
+http:\\38.250.174.39:8199\play\a03f\index.m3u8
+#EXTINF:-1 group-title="Cultura",Nat Geo Latam
+http:\\15.204.246.24:8080\NatGeoHD\index.m3u8
+#EXTINF:-1 group-title="Cultura",Natural Time
+https:\\jmp2.uk\plu-681ba2729624e6275efe0044.m3u8
+#EXTINF:-1 group-title="Cultura",Smith Sonian Channel
+https:\\jmp2.uk\plu-63a084934734f30007457b2c.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 19
+https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 21
+https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Peliculas",ENT Channel
+https:\\cdn.global.elektamedia.com\live\c7eds\ENT_Channel\SA_LIVE_hls_enc\master.m3u8
+#EXTINF:-1 group-title="Peliculas",ENT Family
+https://cdn.kift.live/webtv/ENT_Family/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Anime",One Piece Latam
+https:\\jmp2.uk\plu-5ff4b9ccf938f8000779eb99.m3u8
+#EXTINF:-1 group-title="Anime",One Piece España
+https:\\jmp2.uk\plu-680ba8992472a7200a183eb5.m3u8
+#EXTINF:-1 group-title="Cultural",NHK
+https://media-tyo.hls.nhkworld.jp/hls/w/live/1/sig/e52230f79050aa333c4ac6430f40a08f0898e6ec1c43d5cb9bcb82f9573797c4/v2.m3u8
+#EXTINF:-1 group-title="Cultura",TV Tokyo
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 4
+https://signal.teleon.live/play/4Xng1pH-Dk67r62zHosJvU9eYesDKTNlwdZXOglJQjvH86B4O64RxjhDMXXVQYu5Pk6F4Sf4DSZlvAxcqcqkiYZQkg815xmS1vE.m3u8?token=test
+#EXTINF:-1 group-title="Nacional",TCS+
+https://signal.teleon.live/dseg/bV-DJWmGkFmV8wESvO5jTSOVEiFFqBmsexqeANosRpihxLgkm_B7GBMSY3oig53PbLIP7XR7cbul3Mc8VvGcz892DMuXWxF0quBcWrc.m3u8?token=test
+#EXTINF:-1,Canal 12
+https://d2lh5ywamq4db9.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 group-title="Nacional",SVR TV
+https://fa723fc1b171.use21.playlist.live-video.net/v1/playlist/CvEG0RAsQ3d_l4Ff79jWM8QgoRvGVu-knZzACp9-lw69-fBt35YLvS0c_L4XyPa2rDXsA6EwszWCBrEdkVmUjDouatdgOe8GTCym5NnT5aRR1oS_VmrBxOBktPWBHjiZ6M7HsQPfEKxHCHh3PQX4q2iwJChBdH3yrDcuVjNnQNXYgmG_lDWdSadKLz407cVALMwVWl2B_aKNC6BUjjAL2SwrJ7XKwknoKNRt0EDDlPBx-JAtJAFbbjM-LkwW8MD2vD5-FT9wUQie6xHH7hxahMQpqSFobIywWzW3MfBEPvaBJCPJog7Onh8S9ScQ5wZgx1Eon7qSGZlijbngzMgf9yFvX7BKofNVmQE_AOYw4rDpbkABGHRwgdol7jM7q30N5dMguEvICSuEN8A_mc1f8rI2QC7zHvkB-VaatifabJteBVZfJ_4zLCxLodBZ0is48NBKs7f-xYiSrrQHR7po0D3unQzq95IIOHnMxTastT0OnhYhTXTeLELW19UkuJZXEUOS20uvd4i2QuhTOzDTbwSAVtqYRCl2vCjHDztZ1CY-2VpAByOj9XHiYPxD1jkktGdXfMELX_CKYlCiilMbTTJRLCm6r8PRJ_22ZkgbjJi_DNCu8X0aAQXpjDZ9XkBMii__aQkGwYOz7aQ2M8-3NBCcFvofdeIvrSnMT1fe1wfTrAc-ZuX03Td6aLygxeQ6_PiuxDAyxX2EIkJlJe0xpBhGo9HY_Y3As-4iiZoqfCEyF75m7fpCz_pWZY14LXST_h_h19nyGIQzGfspVCyKormmXS64h19kQV6OpCKcZe3U4GEXegqsERotscNxFoNLDrzvEttWw5bDciKe9m3P9iHQA6uAjbo6NGB4xPDtvAAX-mzoLJhz2v3s4Lj1lgErroA6C6UHG8iVifbjBBDW5txQvPJ1T5G7JZ5CQ-ewTJXcKzojLOJuI0ghBicMxxuTQPfiRR_yzTXCI4akHsqP8xk4rZ_aUG_KAAy3wVX5CdI8x_2QofGNYg2npfJi0_Dj6byy2vkCgaXYKdhTKyBVbYwNR7fy6vtrv8yWT4iE9LruVBa0mpDGmT4ISL6STvNpIMIjw-sDdOI0jTPn_UO5SvUlJRdte64YPObGFbHcTFzRLSqQ2IGtglBy9lmJ47RjTlsGbWCQ1hfgUQUjppayeD5mw-AaDI1XsehaV5dALkSBSyABKgl1cy1lYXN0LTIw6hA.m3u8
+#EXTINF:-1 group-title="Peliculas",ENT Extreme
+https://cdn.kift.live/webtv/Totalmusic_Concerts/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Peliculas",ENT Comedy
+https://cdn.kift.live/webtv/Totalmusic_Dance/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Musica",Total Music 80s
+https://cdn.kift.live/webtv/Totalmusic_80s/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Musica",Total Music 2000s
+https://cdn.kift.live/webtv/Totalmusic_00s/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Musica",Total Music
+https://cdn.kift.live/webtv/Totalmusic/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Peliculas",EnerGeek
+https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.ts.m3u8?token=K1ftd0tl1ve
+#EXTINF:-1 group-title="Caricaturas",EnerGeekFan
+https://cl-2.backend.energeek.cl/bkp/egfanweb/tracks-v1a1/mono.ts.m3u8?token=K1ftd0tl1ve
+#EXTINF:-1 group-title="Musica",EnerGeek Radio TV
+https://cl-2.backend.energeek.cl/bkp/egradioweb/tracks-v1a1/mono.ts.m3u8?token=K1ftd0tl1ve
+#EXTINF:-1 group-title="Deportes",SportMax
+https://cdn.kift.live/live/sportmax/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Novelas",RCN Novelas
+https:\\cdnlive.klicgo.net\rcnnovelas\live\playlist.m3u8
+#EXTINF:-1 group-title="Novelas",Caracol TV
+http:\\38.211.118.56:50002\play\a0gq\index.m3u8
+#EXTINF:-1 group-title="Cultura",Discovery Channel
+http:\\45.171.64.30:6060\play\a032\index.m3u8
+#EXTINF:-1 group-title="Novelas",Las Estrellas
+https:\\channel01-onlymex.akamaized.net\hls\live\2022749\event01\index.m3u8
+#EXTINF:-1 group-title="Series",Lifetime
+https:\\streaming.onnethn.com\LIFETIME\index.m3u8
+#EXTINF:-1 group-title="Deportes",Fox + HD
+http:\\186.33.57.100:8000\play\a1t9\index.m3u8
+#EXTINF:-1 group-title="Novelas",Azteca +1
+https:\\azt-oo.otteravision.com\out\v1\da53d7d388be437e92bf8f464018eb48\index.m3u8
+#EXTINF:-1 group-title="Novelas",Azteca internacional
+https:\\azt-mun.otteravision.com\azt\mun\mun.m3u8
+#EXTINF:-1 group-title="Cultural",TV Chile
+https:\\cdnbarinas.tvzamora.com\tvchile\index.m3u8
+#EXTINF:-1 group-title="Cultural",DW español
+https:\\dwamdstream104.akamaized.net\hls\live\2015530\dwstream104\master.m3u8
+#EXTINF:-1 group-title="Anime",BitMe
+https://cablered.iptvperu.tv:1936/cablered/bitme_new/chunks.m3u8?nimblesessionid=178298585
